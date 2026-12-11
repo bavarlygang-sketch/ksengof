@@ -1,0 +1,26 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="512" height="504" viewBox="0 0 512 504" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="&#208;&#160;&#208;&#181;&#208;&#180;&#208;&#176;&#208;&#186;&#209;&#134;&#208;&#184;&#208;&#190;&#208;&#189;&#208;&#189;&#208;&#176;&#209;&#143; &#209;&#129;&#208;&#181;&#209;&#130;&#208;&#186;&#208;&#176;" clip-path="url(#clip0_0_93)">
+<path id="Vector" d="M512 0H0V504H512V0Z" fill="url(#pattern0_0_93)"/>
+<g id="Vector_3">
+<path d="M256 0V504ZM0 252H512Z" fill="black"/>
+<path d="M256 0V504M0 252H512" stroke="#6F896E" stroke-opacity="0.28"/>
+</g>
+<path id="Vector_4" d="M271.221 93.24H240.779C160.113 93.24 94.72 158.633 94.72 239.299V264.701C94.72 345.367 160.113 410.76 240.779 410.76H271.221C351.887 410.76 417.28 345.367 417.28 264.701V239.299C417.28 158.633 351.887 93.24 271.221 93.24Z" fill="#BDCFB5" fill-opacity="0.61" stroke="#829E81" stroke-opacity="0.48"/>
+<path id="Vector_5" d="M237.88 63H274.12C370.151 63 448 140.849 448 236.88V267.12C448 363.151 370.151 441 274.12 441H237.88C141.849 441 64 363.151 64 267.12V236.88C64 140.849 141.849 63 237.88 63Z" stroke="#829E81" stroke-opacity="0.48"/>
+<path id="Vector_6" d="M234.981 32.76H277.019C388.415 32.76 478.72 123.065 478.72 234.461V269.539C478.72 380.935 388.415 471.24 277.019 471.24H234.981C123.585 471.24 33.28 380.935 33.28 269.539V234.461C33.28 123.065 123.585 32.76 234.981 32.76Z" stroke="#829E81" stroke-opacity="0.48"/>
+</g>
+<defs>
+<clipPath id="clip0_0_93">
+<rect width="512" height="504" fill="white"/>
+</clipPath>
+<pattern id="pattern0_0_93" patternUnits="userSpaceOnUse" patternTransform="matrix(32 0 0 32 0 0)" preserveAspectRatio="none" viewBox="0 0 32 32" width="1" height="1">
+<g id="pattern0_0_93_inner">
+<g id="Frame" clip-path="url(#clip1_0_93)">
+<path id="Vector_2" d="M32 0H0V32" fill="none" stroke="#799379" stroke-opacity="0.22"/>
+</g>
+</g>
+</pattern><clipPath id="clip1_0_93">
+<rect width="32" height="32" fill="white"/>
+</clipPath>
+</defs>
+</svg>

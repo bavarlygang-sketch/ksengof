@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap');
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Inter:Regular';
+  src: url('https://static.figma.com/font/Inter_1') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter:Medium';
+  src: url('https://static.figma.com/font/Inter_1') format('woff2');
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter:Semi Bold';
+  src: url('https://static.figma.com/font/Inter_1') format('woff2');
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Playfair Display:Regular';
+  src: url('https://static.figma.com/font/PlayfairDisplay_wght__1') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Playfair Display:Italic';
+  src: url('https://static.figma.com/font/PlayfairDisplay-Italic_wght__1') format('woff2');
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: 'Inter:Regular', system-ui, sans-serif;
+  --font-caption: 'Inter:Medium', system-ui, sans-serif;
+  --font-control: 'Inter:Semi Bold', system-ui, sans-serif;
+  --font-display: 'Playfair Display:Regular', Georgia, serif;
+  --font-display-accent: 'Playfair Display:Italic', Georgia, serif;
+  --font-headline: 'Manrope', 'Inter:Semi Bold', system-ui, sans-serif;
+  --color-paper: #fbf7fc;
+  --color-sheet: #fffaff;
+  --color-sage: #eee4fc;
+  --color-portrait: #e4dbfa;
+  --color-lime: #f9e5b5;
+  --color-sand: #f8dfe9;
+  --color-line: #dfd2e8;
+  --color-pine: #39204c;
+  --color-moss: #6d3c74;
+  --color-ink: #24152e;
+  --color-copy: #5d4968;
+  --color-accent: #8a3e76;
+  --animate-enter: enter 500ms cubic-bezier(.2,.7,.3,1) both;
+  --animate-slide-left: slide-left 290ms cubic-bezier(.2,.7,.3,1) both;
+  --animate-slide-right: slide-right 290ms cubic-bezier(.2,.7,.3,1) both;
+}
+
+@keyframes enter {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slide-left {
+  from { opacity: .35; transform: translateX(-10px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes slide-right {
+  from { opacity: .35; transform: translateX(10px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    [data-reveal='waiting']:not(:focus-within) {
+      opacity: 0;
+      translate: 0 12px;
+    }
+    [data-reveal='ready'] {
+      animation: var(--animate-enter);
+    }
+  }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
